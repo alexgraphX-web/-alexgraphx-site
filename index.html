@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexgraphx – Layout Designer for print & editorial design</title>
+  <meta name="description" content="Alexandra Gohlke, freelance layout designer and illustrator. Clear, structured layouts for brochures, magazines, catalogues and annual reports.">
+  <!-- Aperçu quand on partage le lien (LinkedIn, Instagram, WhatsApp…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alexgraphx">
+  <meta property="og:title" content="Alexgraphx – Layout Designer for print & editorial design">
+  <meta property="og:description" content="Alexandra Gohlke, freelance layout designer and illustrator. Clear, structured layouts for brochures, magazines, catalogues and annual reports.">
+  <meta property="og:image" content="https://alexgraphx.com/images/og-image.jpg">
+  <meta property="og:url" content="https://alexgraphx.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://alexgraphx.com/">
+  <meta name="theme-color" content="#0A1940">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Futura PT (Adobe Fonts) -->
+  <link rel="stylesheet" href="https://use.typekit.net/hfx5tcm.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="index.html" class="site-header__logo" aria-label="Alexgraphx – home">
+      <img src="images/logo-color.png" alt="Alexgraphx – Layout Designer" width="640" height="318">
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Bouton de langue : la pastille blanche glisse vers FR -->
+    <button class="lang-switch" type="button" data-lang="en" aria-label="Voir le site en français">
+      <span class="lang-switch__knob" aria-hidden="true"></span>
+      <span class="lang-switch__item is-active" lang="en">EN</span>
+      <span class="lang-switch__item" lang="fr">FR</span>
+      <span class="lang-switch__soon" role="status"></span>
+    </button>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="images/hero.jpg" alt="">
+      </div>
+
+      <div class="hero__content container">
+        <div class="hero__text reveal">
+          <h1>Layouts that make your content <span class="brush">speak.</span></h1>
+          <p class="hero__subtitle"><strong>Clear structure</strong>, <strong>strong impact</strong>, for brochures, magazines and reports.</p>
+        </div>
+        <div class="hero__actions reveal">
+          <a href="work.html" class="btn btn--light">See Work <span class="btn__arrow">→</span></a>
+          <a href="about.html" class="btn btn--light">About Me <span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK ===== -->
+    <section class="work container" id="work">
+      <h2 class="work__title reveal">Work</h2>
+
+      <!-- Les cartes sont créées automatiquement à partir de js/projects.js -->
+      <div class="work__grid" id="featured-work"></div>
+
+      <a href="work.html" class="link-more reveal"><span class="link-more__text">See More</span> <span class="link-more__chevron">›</span></a>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== APPROACH / SERVICES ===== -->
+    <section class="approach container">
+      <h2 class="section-title reveal">Every page, carefully <span class="brush">built</span></h2>
+
+      <p class="approach__text reveal">
+        I work closely with you to understand your content, your audience and your goals, then shape everything into pages that are
+        <strong class="accent">clear</strong>, <strong class="accent">structured</strong> and <strong class="accent">easy to read</strong>.
+        From the 40-page annual report to the flyer you need for next week's event.
+      </p>
+
+      <ul class="tags">
+        <li class="tag reveal">Editorial design</li>
+        <li class="tag reveal">Magazines</li>
+        <li class="tag reveal">Brochures</li>
+        <li class="tag reveal">Reports</li>
+        <li class="tag reveal">Catalogues</li>
+        <li class="tag reveal">Print &amp; marketing assets</li>
+      </ul>
+
+      <a href="services.html" class="btn btn--accent reveal">See my services</a>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer container">
+    <hr class="divider">
+
+    <div class="site-footer__main">
+      <a href="index.html" class="site-footer__logo" aria-label="Alexgraphx – home">
+        <img src="images/logo-white.png" alt="Alexgraphx – Layout Designer" width="640" height="319" loading="lazy">
+      </a>
+
+      <ul class="site-footer__col">
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+      </ul>
+
+      <ul class="site-footer__col">
+        <li><a href="mailto:alexgraphx.pro@gmail.com"><img src="images/icons/mail.png" alt="" class="icon">alexgraphx.pro@gmail.com</a></li>
+        <li><span><img src="images/icons/location.png" alt="" class="icon">France</span></li>
+      </ul>
+
+      <ul class="site-footer__col">
+        <li><a href="https://www.behance.net/alexandragohlke2" target="_blank" rel="noopener"><img src="images/icons/behance.png" alt="" class="icon">Behance</a></li>
+        <li><a href="https://www.instagram.com/alex_graphx/" target="_blank" rel="noopener"><img src="images/icons/instagram.png" alt="" class="icon">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/alexandra-gohlke-006517276" target="_blank" rel="noopener"><img src="images/icons/linkedin.png" alt="" class="icon">LinkedIn</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© 2026 Alexandra Gohlke – Alexgraphx. All rights reserved.<br>
+        Alexandra Gohlke EI · SIREN 103 321 444 · France</p>
+      <ul class="site-footer__legal">
+        <li><a href="legal-notice.html">Legal Notice</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

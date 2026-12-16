@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me – Alexgraphx</title>
+  <meta name="description" content="Meet Alexandra Gohlke, the freelance layout designer and illustrator behind Alexgraphx. One designer, from the first brief to the final files.">
+  <!-- Aperçu quand on partage le lien (LinkedIn, Instagram, WhatsApp…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alexgraphx">
+  <meta property="og:title" content="About Me – Alexgraphx">
+  <meta property="og:description" content="Meet Alexandra Gohlke, the freelance layout designer and illustrator behind Alexgraphx. One designer, from the first brief to the final files.">
+  <meta property="og:image" content="https://alexgraphx.com/images/og-image.jpg">
+  <meta property="og:url" content="https://alexgraphx.com/about.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://alexgraphx.com/about.html">
+  <meta name="theme-color" content="#0A1940">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Futura PT (Adobe Fonts) -->
+  <link rel="stylesheet" href="https://use.typekit.net/hfx5tcm.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="index.html" class="site-header__logo" aria-label="Alexgraphx – home">
+      <img src="images/logo-color.png" alt="Alexgraphx – Layout Designer" width="640" height="318">
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Bouton de langue : la pastille blanche glisse vers FR -->
+    <button class="lang-switch" type="button" data-lang="en" aria-label="Voir le site en français">
+      <span class="lang-switch__knob" aria-hidden="true"></span>
+      <span class="lang-switch__item is-active" lang="en">EN</span>
+      <span class="lang-switch__item" lang="fr">FR</span>
+      <span class="lang-switch__soon" role="status"></span>
+    </button>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="about">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero hero--page">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="images/about-hero.jpg" alt="">
+      </div>
+
+      <div class="hero__content container">
+        <div class="hero__text reveal">
+          <h1 class="page-title">
+            <strong>One designer</strong>
+            <span>Every page, carefully <span class="brush">built.</span></span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== THE PERSON BEHIND ===== -->
+    <section class="split container">
+      <!-- Carte qui se retourne : photo -> illustration -> mascotte (voir main.js) -->
+      <div class="flip reveal reveal--left">
+        <button class="flip-card" type="button" aria-label="Flip the card: photo, illustration and mascot">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front is-photo">
+              <span class="flip-card__bg"><img src="images/portrait.webp" alt="Portrait of Alexandra Gohlke" width="560" height="672"></span>
+            </span>
+            <span class="flip-card__face flip-card__face--back"></span>
+          </span>
+        </button>
+        <div class="flip-dots" aria-hidden="true">
+          <span class="is-active"></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="split__text reveal reveal--right">
+        <h2 class="split__title">The person behind</h2>
+        <p>Hi, I'm Alexandra, the person behind <strong>Alexgraphx</strong>. I'm a French <span class="hl">layout designer and illustrator</span> who loves turning dense content into pages that are <span class="hl">clear, structured and pleasant to read</span>.</p>
+        <p>Working solo means you always deal with <span class="hl">the same person</span>, from the first brief to the final files. No middlemen, just <span class="hl">careful work</span> and <span class="hl">honest communication</span>.</p>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== MY APPROACH ===== -->
+    <section class="split split--approach container">
+      <p class="quote reveal reveal--left">Your brand stays yours.<br>I just make it read <span class="brush">beautifully.</span></p>
+
+      <div class="split__text reveal reveal--right">
+        <h2 class="split__title">My approach</h2>
+        <p>Every project starts with listening. Before touching a single page, I take the time to understand <strong class="accent">your content, your audience and your goals</strong>. Then I work within your existing <strong class="accent">brand guidelines</strong>, fonts and colours, so the result feels like it was made in-house, not by an outsider.</p>
+        <p>From there, it's all about structure: <strong class="accent">clear hierarchy</strong>, consistent grids and generous white space, so readers find what they need without effort. And when it's done, you receive <strong class="accent">clean, print-ready files</strong>, delivered on time and ready to go.</p>
+      </div>
+    </section>
+
+    <div class="banner container reveal reveal--zoom">
+      <img src="images/about-banner.jpg" alt="" loading="lazy" width="1800" height="756">
+    </div>
+
+    <hr class="divider container">
+
+    <!-- ===== WHAT I DO ===== -->
+    <section class="what-i-do container">
+      <div class="service-intro reveal reveal--left">
+        <h2 class="service-intro__title"><span class="brush brush--wide">Layout Design</span></h2>
+        <p>Brochures, catalogues, magazines, annual reports and books: I turn your content into <strong class="accent">clear, structured pages</strong>, ready for print or screen.</p>
+      </div>
+
+      <div class="service-intro reveal reveal--left">
+        <h2 class="service-intro__title"><span class="brush brush--wide">Illustrations</span></h2>
+        <p><strong class="accent">Custom illustrations</strong> for covers, editorial pages and brand materials, designed to <strong class="accent">fit naturally</strong> into your layouts.</p>
+      </div>
+
+      <div class="what-i-do__cta reveal">
+        <a href="services.html" class="btn btn--accent">See my services</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer container">
+    <hr class="divider">
+
+    <div class="site-footer__main">
+      <a href="index.html" class="site-footer__logo" aria-label="Alexgraphx – home">
+        <img src="images/logo-white.png" alt="Alexgraphx – Layout Designer" width="640" height="319" loading="lazy">
+      </a>
+
+      <ul class="site-footer__col">
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+      </ul>
+
+      <ul class="site-footer__col">
+        <li><a href="mailto:alexgraphx.pro@gmail.com"><img src="images/icons/mail.png" alt="" class="icon">alexgraphx.pro@gmail.com</a></li>
+        <li><span><img src="images/icons/location.png" alt="" class="icon">France</span></li>
+      </ul>
+
+      <ul class="site-footer__col">
+        <li><a href="https://www.behance.net/alexandragohlke2" target="_blank" rel="noopener"><img src="images/icons/behance.png" alt="" class="icon">Behance</a></li>
+        <li><a href="https://www.instagram.com/alex_graphx/" target="_blank" rel="noopener"><img src="images/icons/instagram.png" alt="" class="icon">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/alexandra-gohlke-006517276" target="_blank" rel="noopener"><img src="images/icons/linkedin.png" alt="" class="icon">LinkedIn</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© 2026 Alexandra Gohlke – Alexgraphx. All rights reserved.<br>
+        Alexandra Gohlke EI · SIREN 103 321 444 · France</p>
+      <ul class="site-footer__legal">
+        <li><a href="legal-notice.html">Legal Notice</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
