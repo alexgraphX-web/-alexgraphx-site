@@ -141,7 +141,9 @@ if (projectRoot && window.PROJECTS) {
       </section>`;
   } else {
     const d = project.details;
-    document.title = `${project.title} – Alexgraphx`;
+    document.title = d.subtitle
+      ? `${project.title} – ${d.subtitle} | Alexgraphx`
+      : `${project.title} – Alexgraphx`;
     const meta = document.querySelector('meta[name="description"]');
     if (meta && d.description) meta.setAttribute("content", d.description);
     // Adresse officielle de cette page projet (pour Google)
