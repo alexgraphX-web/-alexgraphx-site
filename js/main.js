@@ -306,6 +306,11 @@ if (emailBtn) {
 const revealItems = document.querySelectorAll(".reveal");
 const brushes = document.querySelectorAll(".brush");
 
+// Chaque coup de pinceau part au hasard vers la droite ou vers la gauche
+brushes.forEach((brush) => {
+  if (Math.random() < 0.5) brush.classList.add("brush--flip");
+});
+
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
     (entries) => {
