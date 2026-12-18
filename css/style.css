@@ -99,20 +99,22 @@ h3 {
   margin-inline: auto;
 }
 
-/* Mot souligné d'un coup de pinceau */
+/* Mot souligné d'un coup de pinceau :
+   pinceau blanc et texte orange (Vector 9 en blanc) */
 .brush {
   position: relative;
   display: inline-block;
   font-weight: 800;
   z-index: 0;
   white-space: nowrap;
+  color: var(--orange);
 }
 
 .brush::before {
   content: "";
   position: absolute;
-  inset: 18% -6% 2% -4%;
-  background: url("../images/brush.svg") center / 100% 100% no-repeat;
+  inset: -6% -9% -10% -7%;
+  background: url("../images/brush-white.svg") center / 100% 100% no-repeat;
   z-index: -1;
 }
 
@@ -603,9 +605,18 @@ h3 {
   position: absolute;
   inset: 18% -10% 0 -8%;
   z-index: -1;
-  background: url("../images/brush.svg") center / 100% 100% no-repeat;
+  background: url("../images/brush-white.svg") center / 100% 100% no-repeat;
   clip-path: inset(0 100% 0 0);
   transition: clip-path 0.5s var(--ease);
+}
+
+.link-more__text {
+  transition: color 0.3s var(--ease) 0.15s;
+}
+
+.link-more:hover .link-more__text,
+.link-more:focus-visible .link-more__text {
+  color: var(--orange);
 }
 
 .link-more:hover .link-more__text::before,
@@ -1263,8 +1274,14 @@ h3 {
   margin-bottom: 1.2rem;
 }
 
+/* Pinceau retourné : il part de la droite (choisi au hasard dans main.js).
+   L'animation suit le même sens, puisque tout le pinceau est retourné. */
+.brush--flip::before {
+  transform: scaleX(-1);
+}
+
 .brush--wide::before {
-  inset: 15% -5% 0 -5%;
+  inset: -6% -7% -10% -6%;
 }
 
 .service-intro p {
@@ -1352,6 +1369,8 @@ h3 {
   clip-path: inset(0 0 0 0);
 }
 
+
+
 /* Arrivée du haut de page, élément par élément */
 .hero .reveal {
   opacity: 1;
@@ -1411,6 +1430,7 @@ h3 {
   .js .brush::before {
     clip-path: none;
   }
+
 
   .hero__bg img,
   .banner img {
