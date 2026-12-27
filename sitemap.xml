@@ -1,15 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://alexgraphx.com/</loc></url>
-  <url><loc>https://alexgraphx.com/about.html</loc></url>
-  <url><loc>https://alexgraphx.com/services.html</loc></url>
-  <url><loc>https://alexgraphx.com/work.html</loc></url>
-  <url><loc>https://alexgraphx.com/contact.html</loc></url>
-  <url><loc>https://alexgraphx.com/project.html?p=let-me-love-you</loc></url>
-  <url><loc>https://alexgraphx.com/project.html?p=bois-merveilles</loc></url>
-  <url><loc>https://alexgraphx.com/project.html?p=bgf-communication</loc></url>
-  <url><loc>https://alexgraphx.com/project.html?p=iceroll-corner</loc></url>
-  <url><loc>https://alexgraphx.com/project.html?p=yello</loc></url>
-  <url><loc>https://alexgraphx.com/legal-notice.html</loc></url>
-  <url><loc>https://alexgraphx.com/privacy-policy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://alexgraphx.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/about.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/about.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/services.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/services.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/work.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/work.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/work.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/work.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/work.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/work.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/project.html?p=let-me-love-you</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=let-me-love-you"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=let-me-love-you"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/project.html?p=let-me-love-you</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=let-me-love-you"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=let-me-love-you"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/project.html?p=bois-merveilles</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=bois-merveilles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=bois-merveilles"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/project.html?p=bois-merveilles</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=bois-merveilles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=bois-merveilles"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/project.html?p=bgf-communication</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=bgf-communication"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=bgf-communication"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/project.html?p=bgf-communication</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=bgf-communication"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=bgf-communication"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/project.html?p=iceroll-corner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=iceroll-corner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=iceroll-corner"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/project.html?p=iceroll-corner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=iceroll-corner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=iceroll-corner"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/project.html?p=yello</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=yello"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=yello"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/project.html?p=yello</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/project.html?p=yello"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/project.html?p=yello"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://alexgraphx.com/fr/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexgraphx.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://alexgraphx.com/fr/privacy-policy.html"/>
+  </url>
 </urlset>
