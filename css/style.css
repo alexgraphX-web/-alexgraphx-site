@@ -2070,3 +2070,22 @@ html,
 body {
   overflow-x: clip;
 }
+
+/* ---------- 19b. Pinceau des grands titres du haut (accueil, À propos) ----------
+   Avec Futura, le texte est un peu plus bas : on descend le pinceau. */
+.hero .brush::before {
+  inset: 6% -9% -22% -7%;
+}
+
+/* ---------- 20. Version française (dossier fr/) ----------
+   Les mots français sont plus longs : on ajuste quelques titres
+   pour qu'ils ne débordent pas sur téléphone. */
+html[lang="fr"] .work__title {
+  font-size: min(var(--fs-work), 12.5vw);
+}
+
+@media (max-width: 900px) {
+  html[lang="fr"] .section-title {
+    white-space: normal;
+  }
+}
