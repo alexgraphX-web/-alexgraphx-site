@@ -7,6 +7,46 @@ document.documentElement.classList.add("js");
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/* ---------- Langue de la page (EN ou FR) ---------- */
+// Les pages françaises sont dans le dossier fr/ et ont <html lang="fr">
+const IS_FR = document.documentElement.lang === "fr";
+// Depuis fr/, il faut remonter d'un dossier pour trouver les images
+const BASE = IS_FR ? "../" : "";
+// Petits textes affichés par le code, dans les deux langues
+const TXT = IS_FR
+  ? {
+      openMenu: "Ouvrir le menu",
+      closeMenu: "Fermer le menu",
+      notFound: "Projet introuvable",
+      notFoundText: "Ce projet n'existe pas ou a été déplacé.",
+      seeAllWork: "Voir toutes mes réalisations",
+      work: "Réalisations",
+      breadcrumb: "Fil d'Ariane",
+      mission: "La mission",
+      seeMore: "Voir d'autres projets",
+      copied: "E-mail copié !",
+      pressCopy: "Appuyez sur Ctrl+C pour copier",
+      portrait: "Portrait d'Alexandra Gohlke",
+      illu: "Version illustrée d'Alexandra, qui fait coucou",
+      mascot: "Mascotte hamster d'Alexgraphx"
+    }
+  : {
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+      notFound: "Project not found",
+      notFoundText: "This project doesn't exist or has moved.",
+      seeAllWork: "See all my work",
+      work: "Work",
+      breadcrumb: "Breadcrumb",
+      mission: "The Mission",
+      seeMore: "See more projects",
+      copied: "Email copied!",
+      pressCopy: "Press Ctrl+C to copy",
+      portrait: "Portrait of Alexandra Gohlke",
+      illu: "Illustrated version of Alexandra, waving",
+      mascot: "Alexgraphx hamster mascot"
+    };
+
 /* ---------- Menu mobile ---------- */
 const burger = document.querySelector(".burger");
 const nav = document.querySelector(".site-nav");
@@ -14,7 +54,7 @@ const siteHeader = document.querySelector(".site-header");
 
 function setMenu(open) {
   burger.setAttribute("aria-expanded", String(open));
-  burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  burger.setAttribute("aria-label", open ? TXT.closeMenu : TXT.openMenu);
   siteHeader.classList.toggle("menu-open", open);
 }
 
@@ -36,8 +76,8 @@ if (burger && nav && siteHeader) {
 }
 
 /* ---------- Bouton de langue EN / FR ---------- */
-// Passe à true quand la version française (dossier fr/) sera en ligne
-const FRENCH_READY = false;
+// La version française (dossier fr/) est en ligne
+const FRENCH_READY = true;
 
 const langSwitch = document.querySelector(".lang-switch");
 if (langSwitch) {
@@ -102,7 +142,7 @@ function createCard(project) {
   card.href = project.details ? `project.html?p=${project.slug}` : `work.html#${project.slug}`;
   card.id = project.slug;
   card.innerHTML = `
-    <img src="${project.image}" alt="${project.alt}" loading="lazy" width="1200" height="900">
+    <img src="${BASE}${project.image}" alt="${project.alt}" loading="lazy" width="1200" height="900">
     <span class="work-card__label">
       <strong>${project.title}</strong>
       <span>${project.type}</span>
@@ -130,14 +170,14 @@ if (projectRoot && window.PROJECTS) {
   const project = window.PROJECTS.find((p) => p.slug === slug && p.details);
   const paragraphs = (list = []) => list.map((t) => `<p>${t}</p>`).join("");
   const figure = (img, extra = "") =>
-    `<figure class="project-media ${extra} reveal reveal--zoom"><img src="${img.image}" alt="${img.alt || ""}" loading="lazy"></figure>`;
+    `<figure class="project-media ${extra} reveal reveal--zoom"><img src="${BASE}${img.image}" alt="${img.alt || ""}" loading="lazy"></figure>`;
 
   if (!project) {
     projectRoot.innerHTML = `
       <section class="project-head container">
-        <h1 class="project-head__title">Project not found</h1>
-        <p class="project-head__subtitle">This project doesn't exist or has moved.</p>
-        <p><a class="btn btn--light" href="work.html">See all my work</a></p>
+        <h1 class="project-head__title">${TXT.notFound}</h1>
+        <p class="project-head__subtitle">${TXT.notFoundText}</p>
+        <p><a class="btn btn--light" href="work.html">${TXT.seeAllWork}</a></p>
       </section>`;
   } else {
     const d = project.details;
@@ -151,6 +191,16 @@ if (projectRoot && window.PROJECTS) {
     canonical.rel = "canonical";
     canonical.href = location.origin + location.pathname + "?p=" + project.slug;
     document.head.appendChild(canonical);
+    // Même page dans l'autre langue (pour Google)
+    const enUrl = location.origin + "/project.html?p=" + project.slug;
+    const frUrl = location.origin + "/fr/project.html?p=" + project.slug;
+    [["en", enUrl], ["fr", frUrl], ["x-default", enUrl]].forEach(([lang, href]) => {
+      const alt = document.createElement("link");
+      alt.rel = "alternate";
+      alt.hreflang = lang;
+      alt.href = href;
+      document.head.appendChild(alt);
+    });
 
     const blocks = (d.blocks || [])
       .map((b) => {
@@ -176,8 +226,8 @@ if (projectRoot && window.PROJECTS) {
       <section class="project-head container">
         <h1 class="project-head__title reveal">${project.title}</h1>
         <p class="project-head__subtitle reveal">${d.subtitle || project.type}</p>
-        <nav class="breadcrumb reveal" aria-label="Breadcrumb">
-          <a href="work.html">Work</a> <span aria-hidden="true">/</span> <span aria-current="page">${project.title}</span>
+        <nav class="breadcrumb reveal" aria-label="${TXT.breadcrumb}">
+          <a href="work.html">${TXT.work}</a> <span aria-hidden="true">/</span> <span aria-current="page">${project.title}</span>
         </nav>
       </section>
 
@@ -192,9 +242,9 @@ if (projectRoot && window.PROJECTS) {
 
       ${d.mission ? `
       <section class="project-mission">
-        <img class="project-mission__bg" src="${d.mission.image}" alt="" loading="lazy">
+        <img class="project-mission__bg" src="${BASE}${d.mission.image}" alt="" loading="lazy">
         <div class="project-mission__content container reveal reveal--left">
-          <h2 class="project-title">The Mission</h2>
+          <h2 class="project-title">${TXT.mission}</h2>
           ${paragraphs(d.mission.text)}
         </div>
       </section>
@@ -203,7 +253,7 @@ if (projectRoot && window.PROJECTS) {
       <section class="project-body container">${blocks}</section>
 
       <div class="project-back container reveal">
-        <a class="btn btn--light" href="work.html">See more projects</a>
+        <a class="btn btn--light" href="work.html">${TXT.seeMore}</a>
       </div>`;
   }
 }
@@ -213,9 +263,9 @@ const flipCard = document.querySelector(".flip-card");
 if (flipCard) {
   // Les 3 faces de la carte, dans l'ordre
   const FACES = [
-    { cls: "is-photo", html: '<span class="flip-card__bg"><img src="images/portrait.webp" alt="Portrait of Alexandra Gohlke"></span>' },
-    { cls: "is-illu", html: '<span class="flip-card__bg"></span><img class="flip-card__pop" src="images/about-illustration.webp" alt="Illustrated version of Alexandra, waving">' },
-    { cls: "is-mascot", html: '<span class="flip-card__bg"><img src="images/about-mascot.webp" alt="Alexgraphx hamster mascot"></span>' }
+    { cls: "is-photo", html: `<span class="flip-card__bg"><img src="${BASE}images/portrait.webp" alt="${TXT.portrait}"></span>` },
+    { cls: "is-illu", html: `<span class="flip-card__bg"></span><img class="flip-card__pop" src="${BASE}images/about-illustration.webp" alt="${TXT.illu}">` },
+    { cls: "is-mascot", html: `<span class="flip-card__bg"><img src="${BASE}images/about-mascot.webp" alt="${TXT.mascot}"></span>` }
   ];
   const AUTO_DELAY = 3500; // temps entre deux retournements (ms)
 
@@ -234,7 +284,7 @@ if (flipCard) {
   // Précharge les images pour un retournement fluide
   ["images/about-illustration.webp", "images/about-mascot.webp"].forEach((src) => {
     const img = new Image();
-    img.src = src;
+    img.src = BASE + src;
   });
 
   const fill = (side, face) => {
@@ -287,7 +337,7 @@ if (emailBtn) {
     const email = emailBtn.dataset.email;
     try {
       await navigator.clipboard.writeText(email);
-      status.textContent = "Email copied!";
+      status.textContent = TXT.copied;
     } catch (e) {
       // Si la copie automatique est bloquée, on sélectionne le texte
       const range = document.createRange();
@@ -295,7 +345,7 @@ if (emailBtn) {
       const sel = window.getSelection();
       sel.removeAllRanges();
       sel.addRange(range);
-      status.textContent = "Press Ctrl+C to copy";
+      status.textContent = TXT.pressCopy;
     }
     clearTimeout(emailBtn._t);
     emailBtn._t = setTimeout(() => (status.textContent = ""), 2500);
